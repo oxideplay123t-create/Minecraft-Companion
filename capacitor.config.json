@@ -1,0 +1,6 @@
+{
+  "appId": "com.maxim.minecraftcompanion",
+  "appName": "Minecraft Companion",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

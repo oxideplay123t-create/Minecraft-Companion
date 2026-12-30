@@ -1,0 +1,17 @@
+{
+  "name": "minecraft-companion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minecraft Companion for Bedrock Edition",
+  "scripts": {
+    "build": "node -e \"console.log('Static web app ready in www/')\"",
+    "android:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
